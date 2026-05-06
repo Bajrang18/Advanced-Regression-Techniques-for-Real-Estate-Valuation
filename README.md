@@ -161,28 +161,6 @@ Using logarithmic transformation:
 
 ---
 
-# 📁 Project Structure
-
-```bash
-├── data/
-│   ├── train.csv
-│   ├── test.csv
-│
-├── notebooks/
-│   ├── EDA.ipynb
-│   ├── Feature_Engineering.ipynb
-│   ├── Model_Training.ipynb
-│
-├── outputs/
-│   ├── submission.csv
-│   ├── feature_importance.png
-│
-├── requirements.txt
-├── README.md
-```
-
----
-
 # 🚀 How to Run the Project
 
 ## 1️⃣ Clone Repository
