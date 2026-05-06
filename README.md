@@ -257,7 +257,8 @@ jupyter notebook
 
 **Bajrang Kumar**
 
-- B.Tech CSE
+- M.Tech NIT Jalandhar in Mathematics and Computing 2025-27
+- B.Tech CSE 2021-25
 - GATE 2025 Qualified (DA)
 - Machine Learning & Data Science Enthusiast
 
